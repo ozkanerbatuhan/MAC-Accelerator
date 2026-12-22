@@ -114,8 +114,7 @@ results/  benchmark_raw.txt, cycles.csv, speedup.png, plot_results.py
 ```
 
 The NEORV32 core is a **sibling clone (required version: v1.13.2)** at `D:/50-fpga/neorv32` (`git clone --branch v1.13.2 https://github.com/stnolting/neorv32`), referenced by absolute path — not vendored into this repo.
-(`git clone https://github.com/stnolting/neorv32`), referenced by absolute path — not
-vendored into this repo.
+
 
 ---
 

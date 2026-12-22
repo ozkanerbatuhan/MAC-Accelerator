@@ -16,7 +16,7 @@ Baud is fixed at **19200-8N1** to match the NEORV32 bootloader.
 
 ## Configure
 Edit the top of `main/bridge_main.c`:
-- `WIFI_SSID` / `WIFI_PASS` — already set to `Batu50` / `123456789`.
+- `WIFI_SSID` / `WIFI_PASS`: the name and password of your own network.
 - `SERVER_IP` — **set to your PC's LAN IP** (where `server.py` runs). Find it with
   `ipconfig` (Windows) / `ip addr` (Linux). `SERVER_PORT` default 5005.
 

@@ -180,3 +180,8 @@ each re-upload.)
 - [x] Timing closes — WNS **+1.095 ns**, custom instruction off the critical path.
 - [x] Speedup measured: pure-SW vs custom-instruction, **2.66×→3.10×** (rdcycle).
 - [x] Resource report: DSP ≈ 1 %, LUT ≈ 4 %, FF ≈ 2 % (single DSP48E1 for the MAC).
+
+## License
+
+MIT, see [LICENSE](LICENSE). The parts that come from NEORV32 stay under its BSD-3-Clause
+license, see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
